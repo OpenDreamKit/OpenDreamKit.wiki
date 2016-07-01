@@ -15,6 +15,7 @@ Math archives
    * KWARC person: @JazzPirate
  - [ODK/GAP](https://gl.mathhub.info/ODK/GAP) 
    * git repo: `git@gl.mathhub.info:ODK/GAP.git`
+   * math: @markuspf
  - [ODK/FindStat](https://gl.mathhub.info/ODK/FindStat) 
    * git repo: `git@gl.mathhub.info:ODK/FindStat.git`
  - [ODK/ODK](https://gl.mathhub.info/ODK/ODK) 
