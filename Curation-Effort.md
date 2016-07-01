@@ -1,6 +1,9 @@
 There are lots of databases relevant involved, I get a bit lost:
- - [LFX](https://gl.mathhub.info/MMT/LFX) [git](git@gl.mathhub.info:MMT/LFX.git) (@JazzPirate)
- - [alignments](https://gl.mathhub.info/alignments/Public) [git](git@gl.mathhub.info:alignments/Public.git) 
+ - [LFX](https://gl.mathhub.info/MMT/LFX) 
+   *  git repo: git@gl.mathhub.info:MMT/LFX.git 
+   *  responsible person: @JazzPirate
+ - [alignments](https://gl.mathhub.info/alignments/Public)
+   * git repo: git@gl.mathhub.info:alignments/Public.git
  - [ODK/math](https://gl.mathhub.info/ODK/math) [git](git@gl.mathhub.info:ODK/math.git)  Mathematics necessary for alignments
  - [ODK/Sage](https://gl.mathhub.info/ODK/Sage) [git](git@gl.mathhub.info:ODK/Sage.git) 
  - [ODK/GAP](https://gl.mathhub.info/ODK/GAP) [git](git@gl.mathhub.info:ODK/GAP.git)
