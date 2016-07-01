@@ -8,18 +8,18 @@ Math archives
    * git repo: `git@gl.mathhub.info:alignments/Public.git`
  - [ODK/math](https://gl.mathhub.info/ODK/math) Mathematics necessary for alignments
    * git repo: `git@gl.mathhub.info:ODK/math.git`  
-   * KWARC person: 
+   * KWARC person: @JazzPirate
  - [ODK/Sage](https://gl.mathhub.info/ODK/Sage) 
    * git repo: `git@gl.mathhub.info:ODK/Sage.git`
    * lots in `content/`, almost nothing in `sage/`
-   * KWARC person: 
+   * KWARC person: @JazzPirate
  - [ODK/GAP](https://gl.mathhub.info/ODK/GAP) 
    * git repo: `git@gl.mathhub.info:ODK/GAP.git`
  - [ODK/FindStat](https://gl.mathhub.info/ODK/FindStat) 
    * git repo: `git@gl.mathhub.info:ODK/FindStat.git`
  - [ODK/ODK](https://gl.mathhub.info/ODK/ODK) 
    * git repo: `git@gl.mathhub.info:ODK/ODK.git`
-   * KWARC person: 
+   * KWARC person: @JazzPirate
  - [sage-gap-semantic-interface](https://github.com/nthiery/sage-gap-semantic-interface) direct semantic interface between gap and sage
    * git repo: `https://github.com/nthiery/sage-gap-semantic-interface.git`
    * output here is not directly MMT, but allows to see where there is gap semantic information added (should be MMT semantic, but missing targets)
