@@ -1,4 +1,6 @@
-There are lots of databases relevant involved, I get a bit lost:
+Databases
+=========
+
  - [LFX](https://gl.mathhub.info/MMT/LFX) 
    *  git repo: `git@gl.mathhub.info:MMT/LFX.git` 
    *  responsible person: @JazzPirate
@@ -17,5 +19,7 @@ There are lots of databases relevant involved, I get a bit lost:
  - [sage-gap-semantic-interface](https://github.com/nthiery/sage-gap-semantic-interface)
    * git repo: `https://github.com/nthiery/sage-gap-semantic-interface.git`
 
-
+Support
+=======
+Available through a [gitter.im forum](https://gitter.im/UniFormal/MMT)
 
