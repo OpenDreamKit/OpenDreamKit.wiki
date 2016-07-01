@@ -22,7 +22,7 @@ Databases
 
 MMT browser
 ===========
-Available at [odk.mathhub.info](https://odk.mathhub.info/mh/mmt/)
+Available at [odk.mathhub.info/mh/mmt](https://odk.mathhub.info/mh/mmt/)
 
 Support
 =======
