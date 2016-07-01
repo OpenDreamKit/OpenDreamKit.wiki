@@ -28,8 +28,8 @@ Support
 =======
 Available through a [gitter.im forum](https://gitter.im/UniFormal/MMT)
 
-Structure of the MMT folders
-============================
+Structure of the MMT folders (math archives)
+============================================
  - `content/`: one file for each theory, whatever the source
  - `narration/`: narrative structure of where content comes from  (which file, for instance)
  - `relational/`: relational information between theories, which theory includes what
