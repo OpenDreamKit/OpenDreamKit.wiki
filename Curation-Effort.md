@@ -40,5 +40,10 @@ Structure of the math archives
  - `relational/`: relational information between theories, which theory includes what
  - `source/`: default folder where MMT tries to find a source
 
+Useful MMT shell commands
+=========================
 
+ - `log- backend`
+ - `server on 8080`
+ - `build ODK/ODK mmt-omdoc`
 
